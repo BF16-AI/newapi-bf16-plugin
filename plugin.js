@@ -33,7 +33,6 @@ export const meta = {
     "bf16/auto:fast",
     "bf16/auto:coding",
     "bf16/auto:reasoning",
-    "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw",
     "deepseek/deepseek-v4.1-flash-uncensored",
     "deepseek/deepseek-v4.1-flash-uncensored-fast",
     "moonshotai/kimi-k3.1-pro-uncensored",

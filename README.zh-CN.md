@@ -28,7 +28,7 @@ locale: zh-CN
 插件清单内置的回退模型 ID（新增模型请使用 **获取模型列表** 同步）：
 
 - 智能路由：`bf16/auto`、`bf16/auto:fast`、`bf16/auto:coding`、`bf16/auto:reasoning`
-- 开源权重模型：`bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw`、`deepseek/deepseek-v4.1-flash-uncensored`、`deepseek/deepseek-v4.1-flash-uncensored-fast`、`moonshotai/kimi-k3.1-pro-uncensored`、`qwen/qwen4-35b-a3b-uncensored`、`zai-org/glm-5.3-flash-uncensored`、`zai-org/glm-5.3-uncensored`
+- 开源权重模型：`deepseek/deepseek-v4.1-flash-uncensored`（1214）、`deepseek/deepseek-v4.1-flash-uncensored-fast`（1214 Fast）、`moonshotai/kimi-k3.1-pro-uncensored`、`qwen/qwen4-35b-a3b-uncensored`、`zai-org/glm-5.3-flash-uncensored`、`zai-org/glm-5.3-uncensored`
 
 ## 余额查询
 
