@@ -1,10 +1,16 @@
 ---
 changelogVersion: 1
 plugin: "bf16"
-version: "1.0.0"
+version: "1.0.1"
 locale: "zh-CN"
 ---
 # Changelog
+
+## [1.0.1]
+
+### Added
+
+- 回退模型列表新增 `zai-org/glm-5.4-uncensored`，现有默认配置不变。
 
 ## [1.0.0]
 

@@ -1,12 +1,18 @@
 ---
 changelogVersion: 1
 plugin: "bf16"
-version: "1.0.0"
+version: "1.0.1"
 locale: "en"
 translations:
   zh-CN: "CHANGELOG.zh-CN.md"
 ---
 # Changelog
+
+## [1.0.1]
+
+### Added
+
+- Declare `zai-org/glm-5.4-uncensored` in the fallback model list. Existing defaults do not change.
 
 ## [1.0.0]
 
