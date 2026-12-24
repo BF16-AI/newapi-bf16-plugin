@@ -12,7 +12,7 @@ export const meta = {
   apiVersion: 1,
   key: "bf16",
   name: "bf16.ai",
-  version: "1.0.0",
+  version: "1.0.1",
   icon: "text:BF",
   author: {
     name: "BF16 Team",
@@ -39,6 +39,7 @@ export const meta = {
     "qwen/qwen4-35b-a3b-uncensored",
     "zai-org/glm-5.3-flash-uncensored",
     "zai-org/glm-5.3-uncensored",
+    "zai-org/glm-5.4-uncensored",
   ],
   relay: [
     {

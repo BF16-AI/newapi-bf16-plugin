@@ -30,7 +30,7 @@ All inference routes pass the client wire format through unchanged (`converter: 
 Default fallback model IDs included in the manifest (use **Fetch Models** for newly added models):
 
 - Smart routers: `bf16/auto`, `bf16/auto:fast`, `bf16/auto:coding`, `bf16/auto:reasoning`
-- Open-weight models: `deepseek/deepseek-v4.1-flash-uncensored` (1214), `deepseek/deepseek-v4.1-flash-uncensored-fast` (1214 Fast), `moonshotai/kimi-k3.1-pro-uncensored`, `qwen/qwen4-35b-a3b-uncensored`, `zai-org/glm-5.3-flash-uncensored`, `zai-org/glm-5.3-uncensored`
+- Open-weight models: `deepseek/deepseek-v4.1-flash-uncensored` (1214), `deepseek/deepseek-v4.1-flash-uncensored-fast` (1214 Fast), `moonshotai/kimi-k3.1-pro-uncensored`, `qwen/qwen4-35b-a3b-uncensored`, `zai-org/glm-5.3-flash-uncensored`, `zai-org/glm-5.3-uncensored`, `zai-org/glm-5.4-uncensored` (slower output than GLM-5.3)
 
 ## Balance query
 
